@@ -1,0 +1,16 @@
+{
+  "vocab_size": 7701,
+  "embed_dim": 256,
+  "lstm_units": 512,
+  "feat_dim": 256,
+  "att_units": 256,
+  "dropout_rate": 0.5,
+  "max_len": 40,
+  "img_size": [
+    224,
+    224
+  ],
+  "num_patches": 49,
+  "start_token": "<start>",
+  "end_token": "<end>"
+}

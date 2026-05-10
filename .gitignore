@@ -1,0 +1,24 @@
+# Dataset images — download from Kaggle instead
+flickr8k/images/
+
+# Large generated files (regenerate by running the training notebook)
+output/vgg16_features.pkl
+output/features_49x256.pkl
+
+# Old/intermediate per-epoch weight checkpoints
+output/*.weights.h5
+output/checkpoints/
+
+# Old tokenizer versions (use output/try3_tokenizer.pkl)
+output/tokenizer.pkl
+output/tokenizer_v2.pkl
+
+# macOS metadata
+.DS_Store
+
+# IDE
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
